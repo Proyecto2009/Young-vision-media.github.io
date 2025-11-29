@@ -1,89 +1,218 @@
-<!doctype html>
-
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title><!-- REEMPLAZAR: Nombre del emprendimiento -->Mi Emprendimiento</title>
-  <meta name="description" content="<!-- REEMPLAZAR: Descripción corta -->Aquí va una descripción breve de mi emprendimiento." />
-  <style>
-    :root{
-      --bg:#f7f7f8; --card:#ffffff; --accent:#0b82f6; --text:#111;
-      --muted:#555;
-      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
-    }
-    html,body{height:100%;margin:0;background:var(--bg);color:var(--text)}
-    .wrap{max-width:980px;margin:36px auto;padding:20px}
-    header{display:flex;align-items:center;gap:16px}
-    .logo{width:72px;height:72px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#6ad1ff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
-    h1{margin:0;font-size:28px}
-    p.lead{margin:6px 0 18px;color:var(--muted)}
-    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(12,18,40,0.06);margin-bottom:14px}
-    table{width:100%;border-collapse:collapse}
-    th,td{padding:12px 10px;text-align:left;border-bottom:1px solid #eee}
-    th{color:var(--muted);font-weight:600}
-    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
-    footer{margin-top:18px;color:var(--muted);font-size:13px}
-    @media(max-width:600px){
-      .logo{width:56px;height:56px;font-size:18px}
-      h1{font-size:20px}
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agencia Juvenil de Publicidad</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #000;
+            color: #fff;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #111;
+            border-bottom: 2px solid #d4af37;
+        }
+
+        h1 {
+            color: #d4af37;
+            font-size: 38px;
+        }
+
+        h2 {
+            margin-top: 5px;
+            color: #fff;
+            font-weight: 300;
+        }
+
+        .section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .title {
+            color: #d4af37;
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 32px;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 18px;
+            text-align: center;
+        }
+
+        .packages {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: #111;
+            border: 2px solid #d4af37;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .card h3 {
+            color: #d4af37;
+            font-size: 22px;
+        }
+
+        .price {
+            font-size: 20px;
+            margin: 10px 0;
+            color: #fff;
+            font-weight: bold;
+        }
+
+        .card ul {
+            text-align: left;
+            padding-left: 15px;
+        }
+
+        .card li {
+            margin-bottom: 8px;
+        }
+
+        .contact {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            color: #aaa;
+            border-top: 1px solid #333;
+            margin-top: 40px;
+        }
+    </style>
 </head>
+
 <body>
-  <div class="wrap">
-    <header>
-      <div class="logo"><span>ME</span></div>
-      <div>
-        <h1><!-- REEMPLAZAR: Nombre del emprendimiento -->Mi Emprendimiento</h1>
-        <p class="lead"><!-- REEMPLAZAR: Descripción corta -->Producción y venta de [producto] hecho con cariño. Entregas a domicilio dentro de [ciudad].</p>
-      </div>
-    </header>
 
-```
-<section class="card" id="productos">
-  <h2>Productos y precios</h2>
-  <p style="margin-top:6px;color:var(--muted)">Precios actualizados. Para pedidos o dudas usa el contacto abajo.</p>
-  <table>
-    <thead>
-      <tr><th>Producto / Servicio</th><th>Descripción</th><th style="width:140px">Precio</th></tr>
-    </thead>
-    <tbody>
-      <!-- REEMPLAZAR: filas de ejemplo, copia/borra según necesites -->
-      <tr><td>Producto A</td><td>Descripción breve del producto A.</td><td>$10.000</td></tr>
-      <tr><td>Producto B</td><td>Descripción breve del producto B.</td><td>$18.000</td></tr>
-      <tr><td>Servicio C</td><td>Pequeña nota sobre el servicio.</td><td>$25.000</td></tr>
-      <!-- FIN REEMPLAZAR -->
-    </tbody>
-  </table>
+<header>
+    <h1>AGENCIA JUVENIL DE PUBLICIDAD</h1>
+    <h2>Impulsa tu negocio con nosotros</h2>
+</header>
+
+<section class="section">
+    <p><strong>¿Quieres más clientes?</strong><br>
+    Creamos contenido y publicidad para que tu negocio venda más:</p>
+
+    <p>
+        • Diseño de flyers y anuncios<br>
+        • Publicidad para Instagram, Facebook y TikTok<br>
+        • Fotos y videos profesionales<br>
+        • Manejo básico de redes sociales<br>
+        • Precios económicos para emprendedores
+    </p>
+
+    <p><strong>Somos un equipo joven, creativo y comprometido.<br>
+    ¡Trabajamos rápido y con calidad!</strong></p>
 </section>
 
-<section class="card" id="como-pedir">
-  <h2>Cómo pedir</h2>
-  <ol>
-    <li>Escribe por WhatsApp o Instagram (datos abajo) indicando producto y cantidad.</li>
-    <li>Confirmamos disponibilidad y tiempo de entrega.</li>
-    <li>Puedes pagar contra entrega o por transferencia.</li>
-  </ol>
-  <p style="margin:10px 0 0">¿Necesitas factura o envío fuera de la ciudad? Contáctanos y te damos opciones.</p>
+<section class="section">
+    <h2 class="title">Nuestros Paquetes</h2>
+
+    <div class="packages">
+
+        <!-- PAQUETE START -->
+        <div class="card">
+            <h3>🟦 PAQUETE BÁSICO – “START”</h3>
+            <div class="price">30.000 COP</div>
+            <ul>
+                <li>1 diseño (flyer o cartel)</li>
+                <li>1 portada o historia</li>
+                <li>Edición ligera</li>
+                <li>1 revisión</li>
+            </ul>
+        </div>
+
+        <!-- PAQUETE BOOST -->
+        <div class="card">
+            <h3>🟧 PAQUETE INTERMEDIO – “BOOST”</h3>
+            <div class="price">70.000 COP</div>
+            <ul>
+                <li>1 logo simple</li>
+                <li>3 diseños para redes</li>
+                <li>1 reel o video corto</li>
+                <li>2 revisiones</li>
+            </ul>
+        </div>
+
+        <!-- PAQUETE PRO BRANDING -->
+        <div class="card">
+            <h3>🟪 PAQUETE AVANZADO – “PRO BRANDING”</h3>
+            <div class="price">140.000 COP</div>
+            <ul>
+                <li>Logo profesional (2–3 propuestas)</li>
+                <li>Paleta de colores + tipografías</li>
+                <li>5 diseños para redes</li>
+                <li>2 videos cortos</li>
+                <li>Optimización de fotos</li>
+                <li>2 revisiones grandes + detalles</li>
+            </ul>
+        </div>
+
+        <!-- PAQUETE FULL -->
+        <div class="card">
+            <h3>🟩 PAQUETE PREMIUM – “FULL PUBLICITY”</h3>
+            <div class="price">260.000 COP</div>
+            <ul>
+                <li>Logo profesional con variaciones</li>
+                <li>Pack de branding completo</li>
+                <li>8 diseños para redes</li>
+                <li>3 videos publicitarios</li>
+                <li>Mini sesión fotográfica</li>
+                <li>Revisiones ilimitadas</li>
+            </ul>
+        </div>
+
+        <!-- PAQUETE MENSUAL -->
+        <div class="card">
+            <h3>🔥 PAQUETE MENSUAL – “REDES X 1 MES”</h3>
+            <div class="price">180.000 COP</div>
+            <ul>
+                <li>12 diseños al mes</li>
+                <li>4 videos o reels</li>
+                <li>Asesoría de publicación</li>
+                <li>Revisión semanal</li>
+            </ul>
+        </div>
+
+    </div>
 </section>
 
-<section class="card" id="contacto">
-  <h2>Contacto</h2>
-  <p style="margin:6px 0;"><strong>WhatsApp:</strong> <!-- REEMPLAZAR: número o link -->+57 300 000 0000</p>
-  <p style="margin:6px 0;"><strong>Instagram:</strong> <!-- REEMPLAZAR: @usuario -->@miemprendimiento</p>
-  <p style="margin:6px 0;"><strong>Dirección / Zona:</strong> <!-- REEMPLAZAR -->Barrio, Ciudad</p>
-  <p style="margin:12px 0 0"><a class="btn" href="https://wa.me/573000000000?text=Hola%20quiero%20hacer%20un%20pedido">Pedir por WhatsApp</a></p>
+<section class="section">
+    <h2 class="title">Contáctanos</h2>
+    <p class="contact">
+        WhatsApp: ________ <br>
+        Instagram: @_______ <br>
+        Facebook: @_______
+    </p>
 </section>
 
 <footer>
-  <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
-    <div>© <!-- REEMPLAZAR: Año y nombre -->2025 Mi Emprendimiento</div>
-    <div style="color:var(--muted);font-size:13px">Actualizado: <!-- REEMPLAZAR: fecha -->29/11/2025</div>
-  </div>
+    © 2025 Agencia Juvenil de Publicidad – Todos los derechos reservados
 </footer>
-```
 
-  </div>
 </body>
 </html>
+
+  
+  
